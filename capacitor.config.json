@@ -1,0 +1,6 @@
+{
+  "appId": "com.hailu.coffeecontracts",
+  "appName": "Coffee Contracts",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "cleartext": true }
+}
